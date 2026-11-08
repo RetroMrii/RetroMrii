@@ -10,6 +10,7 @@
 Information Science & Applied AI student at Bar-Ilan University.
 
 [![GitHub](https://img.shields.io/badge/GitHub-RetroMrii-181717?style=for-the-badge&logo=github)](https://github.com/RetroMrii)
+[![Projects](https://img.shields.io/badge/Explore-My_Projects-0969DA?style=for-the-badge&logo=github)](https://github.com/RetroMrii?tab=repositories)
 
 </div>
 
@@ -17,126 +18,205 @@ Information Science & Applied AI student at Bar-Ilan University.
 
 ## About Me
 
-I'm an Information Science and Applied AI student interested in building software that combines technical depth with practical applications.
+I'm a third-year Information Science and Applied AI student at Bar-Ilan University, interested in building software that combines strong engineering foundations with intelligent systems.
 
-My projects span machine learning research, natural language processing, full-stack web development, and game systems engineering.
+My work spans machine learning research, natural language processing, full-stack web development, and game systems engineering.
 
-- Exploring applied machine learning and model evaluation
-- Building end-to-end applications using modern web technologies
-- Developing gameplay systems in Unreal Engine 5
-- Interested in reproducible research, software architecture, and intelligent systems
+I'm especially interested in:
+
+- **Applied AI & Machine Learning** — Model development, evaluation, and reproducible experimentation.
+- **Software Engineering** — Modular architecture, reliable systems, and data-driven applications.
+- **Full-Stack Development** — Building complete applications from backend services to interactive interfaces.
+- **Game Development** — Gameplay programming, movement systems, and interactive simulations.
 
 ---
 
 ## Tech Stack
 
-### Languages
+### Programming Languages
 
 [![Languages](https://skillicons.dev/icons?i=python,js,ts,cpp,html,css&theme=dark)](https://skillicons.dev)
 
 ### AI & Machine Learning
 
-[![AI](https://skillicons.dev/icons?i=pytorch,sklearn,numpy&theme=dark)](https://skillicons.dev)
+[![ML](https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark)](https://skillicons.dev)
 
-### Full-Stack Development
+`NumPy` · `Hugging Face Transformers` · `NLP` · `Model Evaluation` · `Data Analysis`
 
-[![Web](https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,tailwind&theme=dark)](https://skillicons.dev)
+### Frontend & Backend
 
-### Development Tools
+[![Web](https://skillicons.dev/icons?i=react,vite,nodejs,express,fastapi,mongodb,tailwind&theme=dark)](https://skillicons.dev)
+
+### Development Tools & Frameworks
 
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,unreal&theme=dark)](https://skillicons.dev)
 
 ---
 
-## Featured Projects
+# Featured Projects
 
-### 01 — PolyBTCv2
-**Machine Learning · Quantitative Research · Data Engineering**
-
-[![Repository](https://img.shields.io/badge/View-Repository-238636?style=flat-square&logo=github)](https://github.com/RetroMrii/polyBTCv2)
-[![Research](https://img.shields.io/badge/Research-Website-0969da?style=flat-square)](https://polybtc-research.vercel.app/)
-
-A machine learning research project investigating whether predictive models can outperform market-implied probabilities in Polymarket's five-minute Bitcoin markets.
-
-**Engineering highlights:**
-- Causal data engineering and chronological model evaluation
-- Market-probability baselines and gradient boosting models
-- Forecast calibration and statistical evaluation
-- Cost-aware paper simulation and execution diagnostics
-- Reproducible research documentation
-- React/TypeScript research website and FastAPI monitoring backend
-
-**Research finding:** Current experiments have not demonstrated a statistically reliable incremental forecasting advantage over market-implied probabilities or a credible after-cost trading edge.
-
-`Python` `scikit-learn` `FastAPI` `React` `TypeScript`
+A selection of projects covering research engineering, applied machine learning, full-stack development, and gameplay systems.
 
 ---
 
-### 02 — TmotionLab
-**Natural Language Processing · Deep Learning · Model Evaluation**
+## 01 — PolyBTCv2
 
-[![Repository](https://img.shields.io/badge/View-Repository-238636?style=flat-square&logo=github)](https://github.com/RetroMrii/TmotionLab)
-![Status](https://img.shields.io/badge/Status-In_Development-d29922?style=flat-square)
+### Machine Learning Research · Quantitative Analysis · Data Engineering
 
-An NLP research laboratory exploring how machine learning models classify emotional language, where models disagree, and which failure patterns emerge.
+[![Repository](https://img.shields.io/badge/View-Repository-238636?style=for-the-badge&logo=github)](https://github.com/RetroMrii/polyBTCv2)
+[![Research Website](https://img.shields.io/badge/Explore-Research-0969DA?style=for-the-badge&logo=vercel)](https://polybtc-research.vercel.app/)
 
-**Engineering highlights:**
-- Classical TF-IDF and Logistic Regression baseline
-- Neural network implemented using NumPy
-- PyTorch TextCNN experiments
-- Model comparison and error analysis
-- FastAPI backend and React/TypeScript frontend
-- Transitioning toward GoEmotions multi-label classification and controlled synthetic-data research
+**Can machine learning outperform market-implied probabilities in five-minute Bitcoin prediction markets?**
 
-The completed earlier experiments and the new research direction are maintained as distinct development tracks.
+PolyBTCv2 is a Python-based research and engineering system investigating this question through causal data engineering, predictive modeling, probability calibration, chronological evaluation, and cost-aware simulation.
 
-`Python` `PyTorch` `NumPy` `scikit-learn` `FastAPI` `React`
+The project combines a research engine with an interactive web publication presenting experiments, evaluation results, and documented limitations.
 
----
+**Technical Highlights**
 
-### 03 — DataSea
-**Full-Stack Development · Data Analytics · Visualization**
+- Causal feature engineering and validated market-data pipelines.
+- Machine learning models evaluated against market-probability baselines.
+- Chronological validation and matched forecast comparisons.
+- Probability calibration and statistical uncertainty analysis.
+- Paper trading simulation, execution diagnostics, and risk controls.
+- Reproducible research artifacts and automated verification.
+- React/TypeScript research interface with a FastAPI-based local monitor.
 
-[![Repository](https://img.shields.io/badge/View-Repository-238636?style=flat-square&logo=github)](https://github.com/RetroMrii/DataSea)
+**Research Outcome**
 
-A full-stack analytics application that transforms structured datasets into visual reports through an authenticated web workspace.
+The experiments have not demonstrated a statistically reliable forecasting advantage over market-implied probabilities or a credible after-cost trading edge.
 
-**Engineering highlights:**
-- CSV, JSON, and XLSX dataset processing
-- Automatic summary statistics and missing-value analysis
-- Outlier detection and chart generation
-- User authentication and protected API routes
-- Private report management with MongoDB
-- Responsive React interface and interactive visualizations
+The project emphasizes methodological rigor, transparent evaluation, and the distinction between functioning software and validated predictive performance.
 
-`React` `JavaScript` `Node.js` `Express` `MongoDB` `Recharts`
+**Stack**
+
+`Python` · `scikit-learn` · `NumPy` · `FastAPI` · `React` · `TypeScript`
+
+[Read the Research](https://github.com/RetroMrii/polyBTCv2/tree/main/research) · [Reproduction Documentation](https://github.com/RetroMrii/polyBTCv2/blob/main/docs/REPRODUCTION.md)
 
 ---
 
-### 04 — Kadaf
-**Unreal Engine 5 · Game Development · Gameplay Architecture**
+## 02 — TmotionLab
 
-[![Repository](https://img.shields.io/badge/View-Repository-238636?style=flat-square&logo=github)](https://github.com/RetroMrii/Kadaf)
-![Status](https://img.shields.io/badge/Status-Early_Development-d29922?style=flat-square)
+### Natural Language Processing · Deep Learning · Research Engineering
 
-A fast-paced, single-player FPS roguelite being developed in Unreal Engine 5.
+[![Repository](https://img.shields.io/badge/View-Repository-238636?style=for-the-badge&logo=github)](https://github.com/RetroMrii/TmotionLab)
+![Status](https://img.shields.io/badge/Status-Research_Application-0969DA?style=for-the-badge)
 
-The game is designed around advanced movement, responsive combat, hero-specific abilities, and deterministic roguelite encounters.
+**An interactive NLP laboratory for exploring how machine learning models recognize and interpret emotional language.**
 
-**Currently implemented:**
-- Core player movement
-- Health systems
+TmotionLab combines a React-based analysis interface with a locally served RoBERTa classifier trained for multi-label emotion detection using Google's GoEmotions dataset.
 
-**Planned systems:**
-- Data-driven weapons and combat
-- Enemy AI and encounter management
-- Hero-specific abilities
-- Deterministic sector generation
-- Progression and persistence
+The project explores model evaluation, interpretability, classification errors, data augmentation, and controlled machine learning experimentation.
 
-Development follows a Blueprint-first workflow with C++ support and a component-oriented architecture.
+**Technical Highlights**
 
-`Unreal Engine 5` `Blueprints` `C++`
+- RoBERTa-based multi-label classification across 28 emotion categories.
+- Interactive text analysis with model scores and detected emotions.
+- Controlled research across four training-sampling strategies and three random seeds.
+- Comparison of real-data oversampling, synthetic-data sampling, and hybrid approaches.
+- Historical model experiments using TF-IDF, Logistic Regression, NumPy MLP, and PyTorch TextCNN.
+- Interactive experiment explorer, research reports, and error analysis.
+- React/TypeScript frontend and FastAPI inference backend.
+- Frozen model artifacts, reproducibility records, and held-out evaluation.
+
+### Model Evaluation
+
+The selected RoBERTa model was evaluated on **5,427 held-out test examples**.
+
+| Metric | Result |
+|:---|---:|
+| Macro F1 | **0.5237** |
+| Micro F1 | **0.6000** |
+| Macro Average Precision | **0.5146** |
+| Exact-Match Accuracy | **0.4205** |
+| Example-Based F1 | **0.6127** |
+
+These results describe the selected frozen model on the documented test set, not comparisons with unrelated datasets.
+
+The controlled experiments showed competitive performance from real-data oversampling without relying on unverified synthetic labels.
+
+**Stack**
+
+`Python` · `PyTorch` · `Hugging Face Transformers` · `scikit-learn` · `FastAPI` · `React` · `TypeScript`
+
+[Research Report](https://github.com/RetroMrii/TmotionLab/blob/master/reports/goemotions/goemotions_research_final_v001.md) · [Evaluation Evidence](https://github.com/RetroMrii/TmotionLab/blob/master/reports/goemotions/final_heldout_test_v001.json)
+
+*The application has been verified locally. Live inference requires separately provisioned model weights.*
+
+---
+
+## 03 — DataSea
+
+### Full-Stack Development · Data Analytics · Visualization
+
+[![Repository](https://img.shields.io/badge/View-Repository-238636?style=for-the-badge&logo=github)](https://github.com/RetroMrii/DataSea)
+![Status](https://img.shields.io/badge/Status-MVP-238636?style=for-the-badge)
+
+**A full-stack analytics application that transforms structured datasets into accessible, interactive reports.**
+
+DataSea provides an authenticated workspace where users can upload data files, generate automatic statistical analysis, visualize results, and manage private reports.
+
+The project emphasizes end-to-end application development, backend processing, database management, and practical data visualization.
+
+**Technical Highlights**
+
+- Upload and processing of CSV, JSON, and XLSX files.
+- Automatic statistical summaries and data-type detection.
+- Missing-value analysis, duplicate detection, and outlier identification.
+- Interactive charts and responsive analytics dashboards.
+- JWT authentication and protected application routes.
+- MongoDB-backed private report storage and management.
+- REST API architecture with validation and error handling.
+- React frontend with reusable components and application state management.
+
+**Stack**
+
+`React` · `JavaScript` · `Node.js` · `Express` · `MongoDB` · `Mongoose` · `Recharts` · `Redux Toolkit`
+
+[Explore DataSea](https://github.com/RetroMrii/DataSea)
+
+---
+
+## 04 — Kadaf
+
+### Unreal Engine 5 · Gameplay Programming · Systems Architecture
+
+[![Repository](https://img.shields.io/badge/View-Repository-238636?style=for-the-badge&logo=github)](https://github.com/RetroMrii/Kadaf)
+![Status](https://img.shields.io/badge/Status-Early_Development-D29922?style=for-the-badge)
+
+**A fast-paced, single-player FPS roguelite being developed in Unreal Engine 5.**
+
+Kadaf is designed around advanced movement, responsive weapon combat, distinct playable heroes, and procedurally assembled combat encounters.
+
+The project follows a Blueprint-first workflow supported by a C++ project foundation, emphasizing reusable gameplay systems, modular architecture, and data-driven development.
+
+**Current Development**
+
+- Player movement systems.
+- Core health systems.
+- Early gameplay foundation and system integration.
+
+**Planned Systems**
+
+- Weapon handling, combat mechanics, and damage interactions.
+- Enemy AI, encounter orchestration, and boss behaviors.
+- Hero-specific abilities and status effects.
+- Deterministic ten-room sector generation.
+- Data-driven items, modifiers, and progression.
+- Save systems, persistent unlocks, and gameplay telemetry.
+
+**Engineering Approach**
+
+The technical architecture separates character-level gameplay state, active runs, encounter management, persistent progression, and presentation.
+
+Systems are designed around reusable components, events, interfaces, and data definitions rather than tightly coupled gameplay logic.
+
+**Stack**
+
+`Unreal Engine 5` · `Blueprints` · `C++` · `Gameplay Systems`
+
+*Current stage: early foundation development.*
 
 ---
 
@@ -150,20 +230,24 @@ Development follows a Blueprint-first workflow with C++ support and a component-
 
 ---
 
-## Current Focus
+## Current Interests
 
-- Advancing TmotionLab's multi-label emotion classification research
-- Developing Kadaf's foundational gameplay systems
-- Improving software engineering and applied AI skills
+```text
+Machine Learning       → Model evaluation and research engineering
+Natural Language       → NLP, transformers, and emotion classification
+Full-Stack Systems     → APIs, databases, and interactive applications
+Game Development       → Unreal Engine 5 and gameplay architecture
+Software Engineering   → Maintainability, testing, and reproducibility
+```
 
 ---
 
 <div align="center">
 
-### Explore My Work
+### Explore More
 
-[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-0969da?style=for-the-badge&logo=github)](https://github.com/RetroMrii?tab=repositories)
+[![Repositories](https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/RetroMrii?tab=repositories)
 
-*Thanks for visiting.*
+**Building, experimenting, and learning through real projects.**
 
 </div>
